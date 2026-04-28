@@ -1,4 +1,5 @@
-const core = require('@actions/core')
+// Triggering path filters for Check Build
+const core = require('@actions/core');
 
 async function main() {
     const version = process.env.GITHUB_ACTION_REF
@@ -62,3 +63,4 @@ main().catch((e) => {
     core.info(e.message)
     core.setFailed(e.message)
 })
+// Triggering path filters
